@@ -1,0 +1,5 @@
+service,patient_count,avg_satisfaction
+emergency,263,79.5475
+surgery,254,80.3150
+general_medicine,242,78.5744
+ICU,241,79.9212
